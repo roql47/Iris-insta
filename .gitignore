@@ -1,0 +1,9 @@
+insta_session/
+insta_config.json
+insta_seen_notifs.json
+fishing.db
+__pycache__/
+*.pyc
+assets/
+venv/
+.env
